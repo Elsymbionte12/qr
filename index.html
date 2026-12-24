@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redirigiendo…</title></head>
+<body>
+<p>Redirigiendo… <a id="a">Toca aquí si no avanza</a></p>
+<script>
+// CAMBIA SOLO EL ENLACE ENTRE COMILLAS
+const DESTINO = "https://www.google.com";
+
+document.getElementById("a").href = DESTINO;
+location.replace(DESTINO);
+</script>
+</body></html>
